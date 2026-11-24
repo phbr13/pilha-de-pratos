@@ -1,0 +1,7 @@
+*.exe
+*.o
+recordes.txt
+recordes_bufe.txt
+volume.txt
+/prints/
+.vscode/
